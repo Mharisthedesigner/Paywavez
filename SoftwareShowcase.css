@@ -1,0 +1,145 @@
+#software {
+  margin: 40px 0 0;
+  padding: 0;
+  position: relative;
+}
+#software * {
+  font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
+}
+.software-pin {
+  padding: 44px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(26px, 5vh, 65px);
+}
+.software-pin > * {
+  flex-shrink: 0;
+}
+#software .heading h1 {
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+#software .heading p {
+  text-transform: none;
+  margin: 14px auto 0;
+  width: min(88vw, 520px);
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+}
+.software-deck {
+  display: grid;
+  width: min(80%, 1260px);
+  gap: 32px;
+}
+.software-deck article {
+  display: grid;
+  grid-template-columns: 53% 44%;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: clamp(26px, 3vw, 52px);
+  border-radius: 18px;
+  box-shadow: 0 12px 42px #1425490c;
+  border: 1px solid #eceef2;
+}
+.software-deck img {
+  width: 100%;
+  height: clamp(250px, 43svh, 470px);
+  object-fit: contain;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 12px;
+}
+.software-deck h2 {
+  font-size: clamp(32px, 4vw, 64px);
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+.software-deck p {
+  font-size: clamp(16px, 1.27vw, 21px);
+  margin: 20px 0 28px;
+  line-height: 1.48;
+  max-width: 42ch;
+  text-transform: none;
+}
+.software-deck a {
+  display: inline-block;
+  background: #376eed;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 15px 25px;
+  text-transform: none;
+}
+.software-deck a:hover {
+  background: #2056c6;
+}
+#software.stacking {
+  height: 350svh;
+}
+.stacking .software-pin {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+  padding: 80px 0 36px;
+}
+.stacking article {
+  grid-area: 1/1;
+  will-change: opacity, transform;
+}
+@media (max-width: 760px) {
+  .software-pin {
+    gap: 18px;
+  }
+  .software-deck {
+    width: 90%;
+  }
+  .software-deck article {
+    grid-template-columns: 100%;
+    padding: 18px;
+    text-align: center;
+    gap: 16px;
+  }
+  .software-deck img {
+    grid-row: 1;
+    height: clamp(142px, 26svh, 265px);
+    padding: 8px;
+  }
+  .software-deck h2 {
+    font-size: clamp(24px, 6.9vw, 34px);
+  }
+  .software-deck p {
+    font-size: 14px;
+    line-height: 1.38;
+    margin: 10px auto 14px;
+  }
+  .software-deck a {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+  #software .heading p {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  .stacking .software-pin {
+    padding: 70px 0 26px;
+  }
+}
+@media (max-width: 760px) and (max-height: 720px) {
+  .software-deck img {
+    height: 21svh;
+  }
+  .software-deck article {
+    gap: 9px;
+    padding: 12px;
+  }
+  #software .heading p {
+    font-size: 13px;
+  }
+}

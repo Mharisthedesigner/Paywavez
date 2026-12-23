@@ -1,0 +1,28 @@
+.heading h1{
+    text-align: center;
+    font-size: 50px;
+}
+
+@media (max-width:1450px) {
+    .heading h1{
+    font-size: 40px;
+}
+}
+
+@media (max-width:830px) {
+    .heading h1{
+    font-size: 35px;
+}
+}
+@media (max-width:700px) {
+    .heading h1{
+    font-size: 30px;
+}
+}
+
+@media (max-width:450px) {
+    .heading h1{
+    font-size: 25px;
+}
+}
+

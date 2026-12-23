@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paywavez</title>
+    <!---------- favicon link -------->
+    <link rel="icon" type="image/png" sizes="16x16" href="img/logo.png" />
+    <!---------- favicon link -------->
+    <!---------- link css ------------>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="loader.css" />
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="hero.css" />
+    <link rel="stylesheet" href="alllogo.css" />
+    <link rel="stylesheet" href="product.css" />
+    <link rel="stylesheet" href="heading.css" />
+    <link rel="stylesheet" href="Feature.css" />
+    <link rel="stylesheet" href="MerchantStory.css" />
+    <link rel="stylesheet" href="Pricing.css" />
+    <link rel="stylesheet" href="SoftwareShowcase.css" />
+    <link rel="stylesheet" href="Testimonial.css" />
+    <link rel="stylesheet" href="Footer.css" />
+    <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+    <link rel="stylesheet" href="AccountSections.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script defer src="AccountSections.js"></script>
+</head>
+
+<body id="home">
+    <div class="preloader" id="preloader">
+
+        <!-- Background Boxes -->
+        <div class="bg">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <img src="img/logo.png" class="logo" alt="logo">
+
+            <div class="bar">
+                <div class="fill" id="fill"></div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#home" aria-label="PayWavez home"><img src="img/logo.png" alt="PayWavez" width="205" height="54"></a>
+            <button type="button" id="menu" aria-expanded="false" aria-controls="navigation" aria-haspopup="dialog">Menu <span aria-hidden="true"></span></button>
+        </div>
+    </header>
+    <dialog id="navigation" aria-label="PayWavez menu">
+        <div class="menu-layout">
+            <div class="menu-top">
+                <a href="#home" aria-label="PayWavez home"><img src="img/logo.png" alt="PayWavez" width="205" height="54"></a>
+                <button type="button" id="close" autofocus>Close <span aria-hidden="true">×</span></button>
+            </div>
+            <nav class="menu-primary" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#product">Products</a>
+                <a href="#solutions">Solution</a>
+                <a href="#software">Industries</a>
+                <a href="#compliance">Compliance</a>
+                <a href="#perks">Perks</a>
+            </nav>
+            <div class="menu-side">
+                <svg class="menu-wave" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true">
+                    <defs><path id="wave-line" d="M-10 168 C 150 320 270 -80 620 85" fill="none" stroke="currentColor"/></defs>
+                    <use href="#wave-line" transform="translate(0 0) rotate(-0.0 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 7) rotate(-0.52 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 14) rotate(-1.04 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 21) rotate(-1.56 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 28) rotate(-2.08 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 35) rotate(-2.6 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 42) rotate(-3.12 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 49) rotate(-3.64 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 56) rotate(-4.16 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 63) rotate(-4.68 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 70) rotate(-5.2 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 77) rotate(-5.720000000000001 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 84) rotate(-6.24 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 91) rotate(-6.76 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 98) rotate(-7.28 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 105) rotate(-7.800000000000001 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 112) rotate(-8.32 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 119) rotate(-8.84 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 126) rotate(-9.36 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 133) rotate(-9.88 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 140) rotate(-10.4 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 147) rotate(-10.92 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 154) rotate(-11.440000000000001 300 160)"/>
+                    <use href="#wave-line" transform="translate(0 161) rotate(-11.96 300 160)"/>
+                </svg>
+                <nav aria-label="Explore PayWavez" class="menu-more">
+                    <a href="#software" data-alpha>Workspace</a>
+                    <a href="#alpha" data-alpha>Alpha</a>
+                    <a href="#connect">Connect</a>
+                    <a href="mailto:info@paywavez.com?subject=Partner%20Center">Partner Center</a>
+                </nav>
+                <div class="menu-actions">
+                    <a href="#apply-now">Apply Now</a>
+                    <!-- Replace the # in href with your merchant portal URL. -->
+                    <a id="portal-link" href="#">Sign In to Your Portal</a>
+                </div>
+
+            </div>
+        </div>
+    </dialog>
+
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="left">
+                <div class="topheading">
+                    <h1>Set Your Rates.<br>
+                        Own Your Processing.<br>
+                        Never a Contract.</h1>
+                    <button>Set up my account</button>
+                </div>
+                <a href="https://maps.app.goo.gl/EiptFHV94wFZj3Wd7" target="_blank">
+                    <div class="review">
+                        <img src="img/googlereview.png" alt="" id="reviewcard">
+                        <span>4.9</span>
+                        <img src="img/stars.png" alt="">
+                    </div>
+                </a>
+            </div>
+            <div class="heroimage">
+                <img fetchpriority="high" srcset="img/machine-small.webp 560w, img/machine.webp 951w" sizes="(max-width:760px) 85vw, 45vw" src="img/machine.webp" alt="">
+            </div>
+            <div class="right">
+                <img src="img/payment-link.webp" alt="Create a PayWavez payment link" width="415" height="227">
+                <p><b>Sign up yourself in minutes, online</b> — no salesperson, no pressure. Choose your own pricing program, get a free terminal, and if you ever want help, a real person shows up. No long-term contract, cancel anytime.</p>
+    <div class="socialmedia">
+<a aria-label="Facebook" href="https://www.facebook.com/paywavez" target="_blank" rel="noopener noreferrer"><i><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" aria-hidden="true" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></i></a>
+<a aria-label="Instagram" href="https://www.instagram.com/paywavez/" target="_blank" rel="noopener noreferrer"><i><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" aria-hidden="true" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg></i></a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/company/paywavez/posts/" target="_blank" rel="noopener noreferrer"><i><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" aria-hidden="true" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+</svg></i></a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="logosection" id="logosection">
+        <!-- Logo section content -->
+        <div class="container">
+            <img width="1650" height="105" src="img/Alllogo.webp" alt="Logo">
+        </div>
+    </section>
+
+    <section class="product" id="product">
+        <div class="product-stage">
+        <div class="heading">
+            <h1>A free smart terminal that fits<br>
+                how you take payments.</h1>
+        </div>
+        <div class="container">
+            <article class="product-card">
+                <div class="product-image-box"><img loading="lazy" decoding="async" src="img/product-1.webp" width="387" height="324" alt="Countertop Smart Terminals"></div>
+                <h3 class="product-title">Countertop Smart<br>Terminals</h3>
+                <p class="product-desc">Built for the checkout counter. Ring up sales, manage tips, and send digital receipts from one dedicated screen. Setup takes minutes, the hardware is on us, and you’re never locked into a contract.</p>
+                <a class="shop-btn" href="mailto:info@paywavez.com?subject=Get%20My%20Free%20Terminal">Get My Free Terminal</a>
+            </article>
+            <article class="product-card">
+                <div class="product-image-box"><img loading="lazy" decoding="async" src="img/product-2.webp" width="387" height="324" alt="Mobile Smart Terminals"></div>
+                <h3 class="product-title">Mobile Smart<br>Terminals</h3>
+                <p class="product-desc">Built for the field. Take payments at the job site, the market, or the customer’s front door. With built-in cellular data, you don’t need Wi-Fi to process a card. Zero hardware costs, zero long-term commitments.</p>
+                <a class="shop-btn" href="mailto:info@paywavez.com?subject=Claim%20My%20Mobile%20Terminal">Claim My Mobile Terminal</a>
+            </article>
+            <article class="product-card">
+                <div class="product-image-box"><img loading="lazy" decoding="async" src="img/product-3.webp" width="387" height="324" alt="Phone-Paired Card Reader"></div>
+                <h3 class="product-title">Phone-Paired<br>Card Reader</h3>
+                <p class="product-desc">A pocket-sized reader that pairs with your phone over Bluetooth — dip, tap, or swipe right from your pocket. Free to get started, no hardware cost.</p>
+                <a class="shop-btn" href="mailto:info@paywavez.com?subject=Get%20My%20Free%20Reader">Get My Free Reader</a>
+            </article>
+            <article class="product-card">
+                <div class="product-image-box"><img loading="lazy" decoding="async" src="img/product-4.webp" width="335" height="324" alt="Virtual Terminal &amp; Payment Links"></div>
+                <h3 class="product-title">Virtual Terminal<br>&amp; Payment Links</h3>
+                <p class="product-desc">Get paid without the hardware. Send digital invoices, text secure payment links, or key in cards over the phone directly from your dashboard. Perfect for securing deposits and remote billing.</p>
+                <a class="shop-btn" href="mailto:info@paywavez.com?subject=Start%20Billing%20Online">Start Billing Online</a>
+            </article>
+            <article class="product-card">
+                <div class="product-image-box"><img loading="lazy" decoding="async" src="img/product-5.webp" width="387" height="324" alt="Self-Service Kiosks"></div>
+                <h3 class="product-title">Self-Service<br>Kiosks</h3>
+                <p class="product-desc">Cut wait times and boost ticket size with a freestanding self-order kiosk. Customers build their own order and pay right at the screen — built for counter-service restaurants and high-volume checkout lines.</p>
+                <a class="shop-btn" href="mailto:info@paywavez.com?subject=Ask%20About%20Kiosks">Ask About Kiosks</a>
+            </article>
+        </div>
+        <div class="product-steps" role="group" aria-label="Select product"></div>
+        </div>
+    </section>
+
+    <section class="scroll-section" id="solutions">
+
+        <div class="scroll-content">
+
+
+            <!-- =====================================
+             HEADING
+        ====================================== -->
+
+            <h1 class="scroll-heading">
+                HERE'S THE QUICK WAY<br>
+                TO DECIDE.
+            </h1>
+
+
+            <!-- =====================================
+             CARDS
+        ====================================== -->
+
+            <div class="cards-wrapper">
+
+
+                <!-- =================================
+                 BOX 1 — LEFT
+            ================================== -->
+
+                <div class="scroll-card">
+
+                    <div class="card-header">
+
+                        <span class="card-dot"></span>
+
+                        <div class="card-title">
+                            BEST IF YOU'RE IN A
+                            SURCHARGE-FRIENDLY STATE
+                        </div>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <p>
+                            PASS THE TRUE COST OF CREDIT CARD
+                            PROCESSING DIRECTLY TO THE CARDHOLDER
+                            — AUTOMATICALLY, AND FULLY COMPLIANT
+                            WITH CARD NETWORK RULES. DEBIT CARDS
+                            ARE NEVER SURCHARGED.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                 BOX 2 — RIGHT
+            ================================== -->
+
+                <div class="scroll-card">
+
+                    <div class="card-header">
+
+                        <span class="card-dot"></span>
+
+                        <div class="card-title">
+                            KEEP 100% OF YOUR SALES.
+                        </div>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <p>
+                            ELIMINATE PROCESSING FEES INSTANTLY
+                            WITH OUR DUAL PRICING PROGRAM —
+                            A LISTED CASH PRICE AND A LISTED
+                            CARD PRICE.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                 BOX 3 — LEFT
+            ================================== -->
+
+                <div class="scroll-card">
+
+                    <div class="card-header">
+
+                        <span class="card-dot"></span>
+
+                        <div class="card-title">
+                            SIMPLE AND TRANSPARENT.
+                        </div>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <p>
+                            PAY ONE FLAT RATE OF 2.5% PLUS $0.15 PER TRANSACTION. USE THE CALCULATOR BELOW TO COMPARE MONTHLY COSTS.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                 BOX 4 — RIGHT
+            ================================== -->
+
+                <div class="scroll-card">
+
+                    <div class="card-header">
+
+                        <span class="card-dot"></span>
+
+                        <div class="card-title">
+                            FAST AND SECURE PAYMENTS.
+                        </div>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <p>
+                            TAKE PAYMENTS AT THE COUNTER, ON THE GO OR ONLINE. LET CUSTOMERS TAP, DIP OR SWIPE AT CHECKOUT.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                 BOX 5 — CENTER
+            ================================== -->
+
+                <div class="scroll-card">
+
+                    <div class="card-header">
+
+                        <span class="card-dot"></span>
+
+                        <div class="card-title">
+                            BUILT FOR YOUR BUSINESS.
+                        </div>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <p>
+                            CHOOSE YOUR PRICING MODEL AND PAIR IT WITH A SMART TERMINAL, CARD READER OR ONLINE PAYMENT LINK.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         MERCHANT ID / DEVICE SCROLL STORY
+    ========================================== -->
+    <section class="merchant-story" id="merchant-story" aria-labelledby="merchant-story-title">
+        <div class="merchant-story__inner">
+            <header class="merchant-story__intro">
+                <h2 class="merchant-story__title" id="merchant-story-title">
+                    SIGN UP ONLINE, DAY OR NIGHT<br>
+                    AND GET YOUR OWN REAL MERCHANT ID.
+                </h2>
+                <p class="merchant-story__lede">
+                    SIGN UP ONLINE WHENEVER IT SUITS YOU.
+                    INSTEAD OF SHARING AN ACCOUNT WITH OTHER BUSINESSES,
+                    YOU GET YOUR OWN DEDICATED MERCHANT ID —
+                    YOUR ACCOUNT, YOUR HISTORY, YOUR STANDING.
+                </p>
+            </header>
+
+            <div class="merchant-story__stage">
+                <div class="merchant-story__column merchant-story__column--left">
+                    <article class="merchant-story__callout">
+                        <h3>YOUR OWN MID, NOT A SHARED ONE</h3>
+                        <p>AGGREGATED PROCESSORS GROUP MANY SMALL MERCHANTS UNDER ONE SHARED ACCOUNT. PAYWAVEZ SETS UP
+                            AN INDIVIDUAL MERCHANT ID IN YOUR BUSINESS NAME.</p>
+                    </article>
+                    <article class="merchant-story__callout">
+                        <h3>SERVING ALL 50 STATES TODAY</h3>
+                        <p>PAYWAVEZ SUPPORTS BUSINESSES ACROSS THE UNITED STATES, WITH PAYMENT PROCESSING BUILT AROUND
+                            YOUR BUSINESS.</p>
+                    </article>
+                </div>
+
+                <div class="merchant-story__device-wrap">
+                    <div class="merchant-story__device" role="img"
+                        aria-label="A Paywavez payment terminal with a payment card being inserted">
+                        <div class="merchant-story__device-frame">
+                            <img loading="lazy" decoding="async" class="merchant-story__real-card" width="245" height="382" src="img/merchant-real-card.webp" alt="Debit card">
+                            <img loading="lazy" decoding="async" class="merchant-story__machine-img" width="875" height="1078" src="img/merchant-machine.webp"
+                                alt="Payment terminal">
+                            <img loading="lazy" decoding="async" class="merchant-story__screen-cardbox" width="168" height="118" src="img/merchant-card-box.png"
+                                alt="Card option on the terminal screen">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="merchant-story__column merchant-story__column--right">
+                    <article class="merchant-story__callout">
+                        <h3>BUILT FOR HOW YOUR INDUSTRY ACTUALLY GETS PAID.</h3>
+                        <p>FROM RETAIL COUNTERS TO MOBILE SERVICES, TAKE PAYMENTS IN THE WAY THAT WORKS FOR YOUR
+                            BUSINESS.</p>
+                    </article>
+                    <article class="merchant-story__callout">
+                        <h3>BANK-GRADE IDENTITY &amp; ACCOUNT VERIFICATION</h3>
+                        <p>IDENTITY AND BANK ACCOUNT VERIFICATION HELP CONFIRM YOUR BUSINESS DETAILS AS PART OF THE
+                            APPLICATION PROCESS.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         PRICING MODELS — ENTRANCE ANIMATIONS
+    ========================================== -->
+    <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="pricing-section__inner">
+            <div class="heading pricing-section__heading">
+                <h1 id="pricing-title">PICK THE PRICING MODEL THAT FITS<br class="pricing-section__desktop-break">
+                    HOW YOU RUN YOUR BUSINESS.</h1>
+                <p>Every Paywavez merchant gets a free smart terminal, next-day funding, and<br
+                        class="pricing-section__desktop-break">
+                    their own merchant ID — no matter which program you choose.</p>
+            </div>
+
+            <div class="pricing-section__cards">
+                <article class="pricing-plan pricing-plan--left" aria-labelledby="pricing-dual-title">
+                    <div class="pricing-plan__content">
+                        <span class="pricing-plan__eyebrow">DUAL PRICING / CASH DISCOUNT</span>
+                        <h2 id="pricing-dual-title">KEEP 100% OF YOUR SALES</h2>
+                        <div class="pricing-plan__rate"><strong>3.5%</strong><span>BUILT INTO CARD PRICE</span></div>
+                        <ul class="pricing-plan__benefits">
+                            <li>HIGHEST MERCHANT SAVINGS OF THE THREE PROGRAMS</li>
+                            <li>FREE SMART TERMINAL, NEXT-DAY FUNDING</li>
+                            <li>CASH AND CARD PRICE BOTH POSTED AT CHECKOUT</li>
+                        </ul>
+                    </div>
+                    <a class="pricing-plan__button" href="#apply-now">LEARN MORE &amp; APPLY</a>
+                </article>
+
+                <article class="pricing-plan pricing-plan--center" aria-labelledby="pricing-surcharge-title">
+                    <span class="pricing-plan__popular">MOST POPULAR</span>
+                    <div class="pricing-plan__content">
+                        <span class="pricing-plan__eyebrow">COMPLIANT CREDIT SURCHARGING</span>
+                        <h2 id="pricing-surcharge-title">STOP PAYING TO GET PAID</h2>
+                        <div class="pricing-plan__rate"><strong>3%</strong><span>CREDIT ONLY</span></div>
+                        <ul class="pricing-plan__benefits">
+                            <li>DEBIT IS NEVER SURCHARGED — FULLY COMPLIANT</li>
+                            <li>FREE SMART TERMINAL, NEXT-DAY FUNDING</li>
+                            <li>BEST FOR LOUISIANA &amp; SURCHARGE-FRIENDLY STATES</li>
+                        </ul>
+                    </div>
+                    <a class="pricing-plan__button pricing-plan__button--filled" href="#apply-now">LEARN MORE &amp; APPLY</a>
+                </article>
+
+                <article class="pricing-plan pricing-plan--right" aria-labelledby="pricing-flat-title">
+                    <div class="pricing-plan__content">
+                        <span class="pricing-plan__eyebrow">FLAT RATE</span>
+                        <h2 id="pricing-flat-title">THE SIMPLEST OPTION</h2>
+                        <div class="pricing-plan__rate"><strong>2.5%</strong><span>+ $0.15</span></div>
+                        <ul class="pricing-plan__benefits">
+                            <li>ONE FLAT RATE ON EVERY TRANSACTION</li>
+                            <li>NO STATEMENT, PCI, OR DOWNGRADE FEES</li>
+                            <li>LIKE SQUARE — BUT BUILT FOR YOUR BOTTOM LINE</li>
+                        </ul>
+                    </div>
+                    <a class="pricing-plan__button" href="#apply-now">LEARN MORE &amp; APPLY</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         VERTICAL SOFTWARE — SCROLL SHOWCASE
+    ========================================== -->
+    <section class="software-showcase" id="software" aria-labelledby="software-title">
+        <div class="software-pin">
+            <div class="heading">
+                <h1 id="software-title">Vertical Software, Built<br> In-House.</h1>
+                <p>Manage detailing jobs, rental bookings and team projects with tools built for the way your business works.</p>
+            </div>
+            <div class="software-deck">
+                <article>
+                    <div><h2>MyDetailIQ</h2>
+                        <p>Schedule detailing jobs, track customer and vehicle history, and turn quotes into paid invoices. Manage one-time jobs and recurring work for cars, boats, RVs and fleets.</p>
+                        <a href="https://mydetailiq.com">Visit MyDetailIQ</a>
+                    </div>
+                    <img src="img/percy.webp" width="478" height="576" alt="Percy, the MyDetailIQ owl" loading="lazy">
+                </article>
+                <article>
+                    <div><h2>Pandarly</h2>
+                        <p>Let customers book rentals online. Track availability, collect deposits and manage invoices, waivers and e-signatures without double-booking equipment.</p>
+                        <a href="https://pandarly.com">Visit Pandarly</a>
+                    </div>
+                    <img src="img/panda.webp" width="478" height="576" alt="Pandarly panda" loading="lazy">
+                </article>
+                <article id="alpha">
+                    <div><h2>Alpha Workspace</h2>
+                        <p>Keep daily work in one shared space. Organize tasks, follow up with your team and see which projects need attention next.</p>
+                        <a href="mailto:info@paywavez.com?subject=Alpha%20Workspace">Ask About Alpha Workspace</a>
+                    </div>
+                    <img src="img/alpha.webp" width="417" height="519" alt="Alpha Workspace wolf" loading="lazy">
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="pw-extra">
+        <div>
+          <small>Run Your Own Numbers</small>
+          <h2>See What Your Current Processor Costs You <br class="calc-break">Every Month.</h2>
+          <p>Enter Your Current Rate And Monthly Card Volume. The Estimate Below Uses The Same Published Rates As Our Three Programs — Nothing Hypothetical.</p>
+          <p>Don't Know Your Rate, Or Want To Enter Your Card Mix, Or Compare Your Current Processor? Try The <button type="button" id="full-toggle" aria-expanded="false" aria-controls="full-fields">Full Calculator</button>.</p>
+        </div>
+        <form>
+          <div>
+            <label for="processor">Who Processes Your Cards Today? (Optional)</label>
+            <select id="processor" name="processor" aria-describedby="processor-help">
+              <option value="">Custom — I'll Type My Exact Rate</option>
+              <option value="2.6" data-fixed="0.15">Square Free — Tap, Dip or Swipe</option>
+              <option value="2.9" data-fixed="0.30">Square Free — Online API</option>
+              <option value="3.3" data-fixed="0.30">Square Free — Online or Invoices</option>
+            </select>
+            <p id="processor-help">Auto-Fills The Rate Below With That Processor’s Published Percentage — Edit It If You Know Your Exact Blended Rate.</p>
+          </div>
+          <div>
+            <label for="rate">Your Current Processing Rate (%)</label>
+            <input id="rate" name="rate" type="number" required min="0" max="100" step="any" placeholder="E.G. 2.9" aria-describedby="rate-help">
+            <p id="rate-help">The Effective Rate On Your Statement, Including Per-Transaction Fees If You Know It</p>
+          </div>
+          <div>
+            <label for="sales">Monthly Card Volume ($)</label>
+            <input id="sales" name="sales" inputmode="decimal" required placeholder="E.G. 20,000" aria-describedby="sales-help">
+            <p id="sales-help">Total Dollars You Run On Cards In An Average Month</p>
+          </div>
+          <div id="full-fields" hidden>
+            <label for="count">Monthly Transactions</label>
+            <input type="number" id="count" name="count" min="1" step="1" placeholder="E.g. 400">
+            <label for="mix">Eligible Credit Card Share (%)</label>
+            <input type="number" id="mix" name="mix" min="0" max="100" step="any" placeholder="E.g. 60">
+            <label for="fees">Total Monthly Fees ($) — Optional</label>
+            <input type="number" id="fees" name="fees" min="0" step=".01" placeholder="Use your statement to calculate your rate">
+          </div>
+          <button class="btn" type="submit">Estimate My Cost</button>
+          <output aria-live="polite"></output>
+        </form>
+      </section>
+      <section id="perks" class="pw-extra">
+        <small>Included With Every Account</small>
+        <h2>
+          Everything That Comes With<br>Your PayWavez Account.
+        </h2>
+        <p class="lede">
+          The tools and support you need to take payments and keep track of
+          sales, whichever pricing model you choose.
+        </p>
+        <div class="grid">
+          <article>
+            <b>01</b>
+            <h3>Your own MID</h3>
+            <p>
+              Your business gets a dedicated merchant ID so you can build a
+              processing history in your own name.
+            </p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Gateway, apps & online payments</h3>
+            <p>
+              Take payments in person and online. Send a secure link when your
+              customer can’t be there in person.
+            </p>
+          </article>
+          <article id="compliance">
+            <b>03</b>
+            <h3>PCI assistance & support</h3>
+            <p>
+              Get help with your PCI questionnaire and questions about handling
+              card data.
+            </p>
+          </article>
+          <article>
+            <b>04</b>
+            <h3>Funding & deposits</h3>
+            <p>
+              Track deposits against daily sales and see when your next payout
+              is due.
+            </p>
+          </article>
+          <article>
+            <b>05</b>
+            <h3>Invoicing & cards on file</h3>
+            <p>
+              Invoice a customer after a job or save their card with permission
+              for repeat visits.
+            </p>
+          </article>
+          <article>
+            <b>06</b>
+            <h3>Merchant portal & statements</h3>
+            <p>
+              Review transactions, download statements and export reports for
+              your books.
+            </p>
+          </article>
+          <article>
+            <b>07</b>
+            <h3>Compliance support</h3>
+            <p>
+              Get help setting up your pricing program, including how to display
+              prices at checkout.
+            </p>
+          </article>
+          <article>
+            <b>08</b>
+            <h3>In-house underwriting</h3>
+            <p>
+              Work directly with the team reviewing your application if they
+              need more information.
+            </p>
+          </article>
+          <article>
+            <b>09</b>
+            <h3>Support from real people</h3>
+            <p>
+              Reach a person when you need a hand connecting your terminal or
+              tracing a payment.
+            </p>
+          </article>
+        </div>
+        <a class="outline" href="#apply-now">Get all 9 benefits</a>
+      </section>
+      <section id="capital" class="pw-extra">
+        <h2>
+          Need <em>Working</em> Capital? Access A Cash Advance Against Your
+          <em>Future Sales.</em>
+        </h2>
+        <img
+          width="996"
+          height="966"
+          loading="lazy"
+          decoding="async"
+          src="img/phone.webp"
+          alt="Illustration of a sample cash advance offer on a phone"
+        />
+        <small>For established merchants</small>
+        <p><strong>Start by becoming a merchant</strong><br>Cash advances are available to PayWavez merchants in good standing. Apply for a pricing plan above first, then ask about a cash advance once you’re set up.</p>
+        <p>Once you’re processing with PayWavez, you can apply for a merchant cash advance — funding based on your processing history, repaid automatically as a small share of future card sales. No fixed monthly payment to track.</p>
+        <a class="btn" href="#pricing">See Pricing Plan</a>
+      </section>
+
+    <!-- =========================================
+         GOOGLE TESTIMONIALS
+    ========================================== -->
+    <section class="testimonial-section" id="testimonials" aria-labelledby="testimonial-title">
+        <div class="testimonial-section__inner">
+            <div class="heading testimonial-section__heading">
+                <h1 id="testimonial-title">
+                    RATED 4.9 OUT OF 5 BY REAL<br class="testimonial-section__desktop-break">
+                    PAYWAVEZ MERCHANTS ON GOOGLE.
+                </h1>
+            </div>
+
+
+            <div class="testimonial-slider swiper">
+                <div class="swiper-wrapper">
+                    <article class="testimonial-card swiper-slide">
+                        <div class="testimonial-card__top">
+                            <img loading="lazy" decoding="async" class="testimonial-stars-img" src="img/testimonial-stars.png" alt="5 star rating">
+                            <img loading="lazy" decoding="async" class="testimonial-google-img" src="img/testimonial-google-icon.png" alt="Google">
+                        </div>
+                        <p class="testimonial-card__quote">
+                            GREAT COMPANY! BEST CUSTOMER SERVICE AND HANDS ON CARE FOR YOUR COMPANY!
+                        </p>
+                        <div class="testimonial-card__author">
+                            <img loading="lazy" decoding="async" class="testimonial-avatar-img" src="img/testimonial-avatar-linda.png"
+                                alt="Linda Salim">
+                            <div>
+                                <h3>LINDA SALIM</h3>
+                                <span>3 YEARS AGO</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card swiper-slide">
+                        <div class="testimonial-card__top">
+                            <img loading="lazy" decoding="async" class="testimonial-stars-img" src="img/testimonial-stars.png" alt="5 star rating">
+                            <img loading="lazy" decoding="async" class="testimonial-google-img" src="img/testimonial-google-icon.png" alt="Google">
+                        </div>
+                        <p class="testimonial-card__quote">
+                            BEEN DEALING WITH ZAC FOR SOMETIME NOW, GREAT RATES AND EVERYTHING HE SAYS IS EXACTLY WHAT
+                            HE DOES. GREAT JOB. WE APPRECIATE WHAT YOU DO.
+                        </p>
+                        <div class="testimonial-card__author">
+                            <img loading="lazy" decoding="async" class="testimonial-avatar-img" src="img/testimonial-avatar-harold.png"
+                                alt="Harold Motter">
+                            <div>
+                                <h3>HAROLD MOTTER</h3>
+                                <span>11 MONTHS AGO</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card swiper-slide">
+                        <div class="testimonial-card__top">
+                            <img loading="lazy" decoding="async" class="testimonial-stars-img" src="img/testimonial-stars.png" alt="5 star rating">
+                            <img loading="lazy" decoding="async" class="testimonial-google-img" src="img/testimonial-google-icon.png" alt="Google">
+                        </div>
+                        <p class="testimonial-card__quote">
+                            I'VE WORKED WITH A FEW PAYMENT PROCESSORS OVER THE YEARS, AND PAYWAVEZ HAS BEEN THE BEST BY
+                            FAR.
+                        </p>
+                        <div class="testimonial-card__author">
+                            <img loading="lazy" decoding="async" class="testimonial-avatar-img" src="img/testimonial-avatar-charles.png"
+                                alt="Charles Goodman">
+                            <div>
+                                <h3>CHARLES GOODMAN</h3>
+                                <span>5 MONTHS AGO</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card swiper-slide">
+                        <div class="testimonial-card__top">
+                            <img loading="lazy" decoding="async" class="testimonial-stars-img" src="img/testimonial-stars.png" alt="5 star rating">
+                            <img loading="lazy" decoding="async" class="testimonial-google-img" src="img/testimonial-google-icon.png" alt="Google">
+                        </div>
+                        <p class="testimonial-card__quote">
+                            Steffan is very helpful. He is quick to respond. He takes care of any problems or questions
+                            or concerns I have and resolves them immediately I am very happy we have this business
+                            relationship I trust and follow his advice. Thank you Steffan!
+                        </p>
+                        <div class="testimonial-card__author">
+                            <img loading="lazy" decoding="async" class="testimonial-avatar-img" src="img/ruthyluis.png" alt="ruthyluis salguero">
+                            <div>
+                                <h3>ruthyluis salguero</h3>
+                                <span>2 years AGO</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card swiper-slide">
+                        <div class="testimonial-card__top">
+                            <img loading="lazy" decoding="async" class="testimonial-stars-img" src="img/testimonial-stars.png" alt="5 star rating">
+                            <img loading="lazy" decoding="async" class="testimonial-google-img" src="img/testimonial-google-icon.png" alt="Google">
+                        </div>
+                        <p class="testimonial-card__quote">
+                            Steffan is the best! Works with me in every way possible & helps to make sure that my needs
+                            for my company to excel are met. I told him what I was wanting, he analyzed everything, and
+                            then came back with a plan to meet my wants and not just my needs.
+                        </p>
+                        <div class="testimonial-card__author">
+                            <img loading="lazy" decoding="async" class="testimonial-avatar-img" src="img/kelly.png" alt="Kelly Johnson">
+                            <div>
+                                <h3>Kelly Johnson</h3>
+                                <span>2 years AGO</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                </div>
+
+                <div class="testimonial-pagination"></div>
+            </div>
+
+            <a class="testimonial-section__google-link"
+                href="https://www.google.com/maps/place/PayWavez/@30.3134183,-87.7149683,13.08z/data=!3m1!5s0x889a055005e6a107:0x9fdec998c09e39d7!4m6!3m5!1s0x889a050f02b18083:0xad9193db3bf6dad3!8m2!3d30.3123992!4d-87.6879402!16s%2Fg%2F11w4gzn2kj?entry=ttu"
+                target="_blank" rel="noopener noreferrer">
+                VIEW MORE REVIEWS ON GOOGLE
+            </a>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         FINAL CTA / NEWSLETTER STYLE SECTION
+    ========================================== -->
+    <section class="final-cta" id="apply-now">
+        <div class="final-cta__box">
+            <h2>READY TO STOP OVERPAYING<br>ON EVERY TRANSACTION?</h2>
+            <p>START YOUR APPLICATION IN ABOUT<br>TWO MINUTES. NO SALES CALL. NO OBLIGATION.</p>
+            <a class="final-cta__button" href="mailto:info@paywavez.com?subject=Merchant%20application">
+                <span>APPLY TODAY!</span>
+                <span class="final-cta__arrow" aria-hidden="true">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="site-footer__top">
+                <a class="site-footer__brand" href="#" aria-label="PayWavez home">
+                    <span class="site-footer__brand-pay">Pay</span><span
+                        class="site-footer__brand-wavez">Wavez</span><sup>TM</sup>
+                </a>
+
+                <p class="site-footer__about">
+                    MERCHANT PAYMENT PROCESSING AND FREE SMART<br>
+                    POS TERMINAL PLACEMENT FOR U.S. BUSINESSES,<br>
+                    BASED IN GULF SHORES, ALABAMA.
+                </p>
+            </div>
+
+            <div class="site-footer__divider"></div>
+
+            <div class="site-footer__links-grid">
+                <div class="site-footer__column">
+                    <h3>QUICK LINKS</h3>
+                    <a href="#">HOME</a>
+                    <a href="#product">PRODUCTS</a>
+                    <a href="#solutions">SOLUTIONS</a>
+                    <a href="#software">INDUSTRIES</a>
+                    <a href="#compliance">COMPLIANCE</a>
+                    <a href="#">ISO &amp; ISV PARTNERS</a>
+                    <a href="#">GUIDES</a>
+                    <a href="#">SERVICE AREAS</a>
+                </div>
+
+                <div class="site-footer__column">
+                    <h3>GET STARTED</h3>
+                    <a href="#apply-now">APPLY NOW</a>
+                    <a href="#perks">PERKS</a>
+                    <a href="#">CONNECT</a>
+                    <a href="#">MERCHANT APP</a>
+                    <a href="#">PLAY LEO'S WAVE RUN (FREE GAME)</a>
+                </div>
+
+                <div class="site-footer__column">
+                    <h3>SOCIAL MEDIA</h3>
+<a aria-label="Facebook" href="https://www.facebook.com/paywavez" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
+<a aria-label="Instagram" href="https://www.instagram.com/paywavez/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/company/paywavez/posts/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+                </div>
+
+                <div id="connect" class="site-footer__column site-footer__contact">
+                    <h3>CONTACT US</h3>
+                    <a href="https://www.google.com/maps/place/PayWavez/@30.3134183,-87.7149683,13.08z/data=!3m1!5s0x889a055005e6a107:0x9fdec998c09e39d7!4m6!3m5!1s0x889a050f02b18083:0xad9193db3bf6dad3!8m2!3d30.3123992!4d-87.6879402!16s%2Fg%2F11w4gzn2kj?entry=ttu"
+                        target="_blank" rel="noopener noreferrer">
+                        <span class="site-footer__contact-icon"><i><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" aria-hidden="true" fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+  <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"/>
+  <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg></i></span>
+                        <span>GULF SHORES, AL</span>
+                    </a>
+                    <a href="mailto:info@paywavez.com">
+                        <span class="site-footer__contact-icon"><i><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" aria-hidden="true" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg></i></span>
+                        <span>INFO@PAYWAVEZ.COM</span>
+                    </a>
+                    <a href="tel:+18888692291">
+                        <span class="site-footer__contact-icon"><i><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" aria-hidden="true" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+  <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+</svg></i></span>
+                        <span>+1 888-869-2291</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="site-footer__divider site-footer__divider--bottom"></div>
+
+            <div class="site-footer__bottom">
+                <a href="#">TERMS &amp; CONDITIONS</a>
+                <p>© 2026 PAYWAVEZ. ALL RIGHTS RESERVED.</p>
+                <a href="#">PRIVACY POLICY</a>
+            </div>
+        </div>
+    </footer>
+    <a class="back-top" href="#home" title="Back to top" aria-label="Back to top">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 20V4M5 11l7-7 7 7"/>
+                    </svg>
+                </a>
+
+
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+
+<!---------- swiper js ----------->
+<script src="vendor/swiper-bundle.min.js"></script>
+<!---------- swiper js ----------->
+<!---------- javascript ---------->
+<script src="style.js"></script>
+<script src="header.js"></script>
+<script src="Feature.js"></script>
+<script src="MerchantStory.js"></script>
+<script src="Pricing.js"></script>
+<script src="Testimonial.js"></script>
+<script src="product.js"></script>
+<script src="LastTouch.js"></script>
+<script src="SoftwareShowcase.js"></script>
+<!---------- javascript ---------->
+
+</body>
+</html>

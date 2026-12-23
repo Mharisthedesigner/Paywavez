@@ -1,0 +1,454 @@
+/* Shared button shapes, touch targets and section spacing */
+:root {
+  --section-space: clamp(56px, 6vw, 96px);
+  --gutter: clamp(16px, 5vw, 84px);
+}
+#menu,
+#close,
+#navigation .menu-actions a,
+.hero .container .left .topheading button,
+.product .shop-btn,
+.pricing-plan__button,
+.software-deck a,
+#calculator .btn,
+#perks .outline,
+#capital .btn,
+.testimonial-section__google-link,
+.final-cta__button {
+  border-radius: 12px;
+  min-height: 44px;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.25;
+}
+#navigation .menu-actions a,
+.final-cta__button {
+  min-height: 54px;
+  padding-inline: 24px;
+}
+#navigation .menu-actions a {
+  min-height: clamp(48px, 7vh, 76px);
+}
+#header #menu,
+#navigation #close {
+  height: 46px;
+}
+#product .shop-btn {
+  padding-inline: 12px;
+  min-height: 44px;
+}
+#software .software-deck a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+#calculator .btn,
+#perks .outline,
+#capital .btn {
+  padding: 14px 24px;
+}
+.hero .container .right .socialmedia {
+  gap: 12px;
+}
+.hero .container .right .socialmedia i {
+  width: clamp(44px, 4vw, 58px);
+  height: auto;
+  aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
+  border-radius: 12px;
+  font-size: clamp(21px, 1.75vw, 27px);
+}
+.back-top,
+.product-steps button,
+.site-footer__contact-icon {
+  border-radius: 12px;
+}
+:is(button, a):focus-visible {
+  outline: 3px solid #93b6ff;
+  outline-offset: 2px;
+}
+#solutions,
+#merchant-story {
+  margin-top: var(--section-space);
+}
+#pricing {
+  padding-block: var(--section-space) 0 !important;
+}
+#software {
+  margin-top: 0;
+}
+.pw-extra {
+  margin-top: var(--section-space);
+}
+#testimonials {
+  padding-block: var(--section-space) 0 !important;
+}
+.final-cta {
+  padding-block: var(--section-space) !important;
+}
+#pricing .pricing-section__inner,
+#testimonials .testimonial-section__inner,
+.final-cta__box {
+  max-width: 1220px;
+}
+#pricing .pricing-plan__button,
+.testimonial-section__google-link {
+  font-size: 12px;
+}
+#pricing .pricing-plan__benefits li,
+.testimonial-card__quote {
+  font-size: clamp(12px, 0.9vw, 14px);
+  line-height: 1.55;
+}
+#pricing .pricing-section__heading p,
+.final-cta__box p {
+  font-size: clamp(12px, 1vw, 15px);
+}
+.site-footer__column a {
+  overflow-wrap: anywhere;
+}
+.site-footer__bottom {
+  padding-right: 48px;
+}
+#perks .grid {
+  align-items: stretch;
+}
+#perks article {
+  min-width: 0;
+}
+#perks h3 {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1050px) {
+  .site-footer__column a {
+    font-size: 12px;
+  }
+  #calculator form {
+    min-width: 0;
+  }
+  #calculator select {
+    text-overflow: ellipsis;
+  }
+}
+@media (max-width: 830px) {
+  #hero {
+    padding-inline: var(--gutter);
+  }
+  #hero .container {
+    padding-top: 92px;
+  }
+  #hero .container .left .topheading {
+    width: min(100%, 540px);
+    margin: auto;
+    text-align: center;
+  }
+  #hero .container .right p {
+    font-size: clamp(14px, 2.15vw, 16px);
+    line-height: 1.55;
+    max-width: 540px;
+    text-align: center;
+    margin: 0 auto;
+  }
+  #hero .container .right .socialmedia {
+    justify-content: center;
+    margin-top: 18px;
+  }
+  #hero .container .heroimage {
+    width: min(72%, 360px);
+    margin: 20px auto 8px;
+  }
+  #hero .container .left .review {
+    margin: 48px auto 0;
+  }
+}
+@media (max-width: 760px) {
+  #pricing,
+  #testimonials,
+  .final-cta {
+    padding-inline: var(--gutter) !important;
+  }
+  #pricing .pricing-section__heading,
+  #testimonials .testimonial-section__heading {
+    margin-bottom: 32px;
+  }
+  #pricing .heading h1,
+  #testimonials .heading h1,
+  #software .heading h1,
+  .final-cta__box h2 {
+    font-size: clamp(22px, 6.4vw, 34px);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .final-cta__box {
+    min-height: 280px;
+    padding: 38px 16px;
+  }
+  .final-cta__button {
+    padding-inline: 20px;
+  }
+  .site-footer__inner {
+    padding-inline: var(--gutter);
+  }
+  .site-footer__bottom {
+    padding: 20px 0 80px;
+  }
+  #capital .btn,
+  #perks .outline {
+    min-height: 48px;
+  }
+  .software-deck a {
+    padding-inline: 16px;
+  }
+}
+
+/* Keep the pinned headings clear of the fixed navigation. */
+#merchant-story {
+  padding-block: 84px 18px !important;
+}
+#merchant-story .merchant-story__title {
+  font-size: clamp(26px, min(3vw, 5svh), 48px);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+#merchant-story .merchant-story__stage {
+  container-type: size;
+}
+#merchant-story .merchant-story__device {
+  width: min(100%, 510px, 80cqh);
+}
+#merchant-story .merchant-story__device-wrap {
+  min-width: 0;
+}
+#merchant-story .merchant-story__column {
+  gap: clamp(30px, 8vh, 90px);
+}
+#solutions .scroll-heading {
+  line-height: 1.1;
+  text-wrap: balance;
+}
+#solutions .scroll-content {
+  padding-top: 76px;
+}
+#solutions .cards-wrapper {
+  margin-top: clamp(22px, 5svh, 56px);
+}
+#software .software-deck h2 {
+  line-height: 1.08;
+}
+#software .software-pin {
+  padding-top: 82px;
+}
+.site-footer__brand {
+  line-height: 1.12;
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  #solutions .scroll-content {
+    width: 100%;
+  }
+  #solutions .scroll-card {
+    width: min(46%, 360px);
+  }
+  #solutions .scroll-card:nth-child(1),
+  #solutions .scroll-card:nth-child(3) {
+    left: 2%;
+  }
+  #solutions .scroll-card:nth-child(2),
+  #solutions .scroll-card:nth-child(4) {
+    right: 2%;
+  }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  #merchant-story {
+    padding-block: 76px 12px !important;
+  }
+  #merchant-story .merchant-story__title {
+    font-size: clamp(18px, 5.5vw, 31px);
+  }
+  #merchant-story .merchant-story__lede {
+    font-size: clamp(10px, 2.55vw, 13px);
+  }
+  #merchant-story .merchant-story__stage {
+    padding-top: 8px;
+  }
+  #merchant-story .merchant-story__device-wrap {
+    height: calc(100% - 122px);
+    display: grid;
+    place-items: center;
+    grid-template-columns: 100%;
+  }
+  #merchant-story .merchant-story__device {
+    width: min(90%, 390px, calc(80cqh - 98px));
+  }
+  #merchant-story .merchant-story__callout {
+    top: calc(100% - 116px);
+  }
+  #merchant-story .merchant-story__callout p {
+    font-size: clamp(11px, 2.8vw, 13px);
+    line-height: 1.35;
+  }
+  #merchant-story .merchant-story__callout h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+  #merchant-story .merchant-story__callout {
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 700px) {
+  #solutions .scroll-heading {
+    font-size: clamp(22px, 6.2vw, 32px);
+  }
+  #solutions .scroll-card .card-body p {
+    font-size: 12px;
+    line-height: 1.52;
+  }
+  #solutions .scroll-card .card-header {
+    height: 76px;
+  }
+}
+@media (max-height: 700px) {
+  #solutions .scroll-heading {
+    font-size: clamp(22px, 4svh, 32px);
+  }
+  #solutions .cards-wrapper {
+    margin-top: 22px;
+  }
+  #solutions .cards-wrapper .scroll-card {
+    height: min(340px, 58svh);
+  }
+  #solutions .cards-wrapper .scroll-card:nth-child(even) {
+    top: 20px;
+  }
+  #solutions .cards-wrapper .scroll-card .card-header {
+    height: 68px;
+  }
+  #solutions .cards-wrapper .scroll-card .card-body {
+    padding: 14px 18px;
+  }
+  #solutions .cards-wrapper .scroll-card .card-body p {
+    line-height: 1.48;
+  }
+}
+@media (max-height: 540px) {
+  #solutions {
+    height: auto;
+    min-height: 0;
+    padding: 72px var(--gutter) 32px;
+  }
+  #solutions .scroll-content {
+    height: auto;
+    padding-top: 0;
+    width: 100%;
+  }
+  #solutions .cards-wrapper {
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(285px, 100%), 1fr));
+    gap: 18px;
+  }
+  #solutions .cards-wrapper > .scroll-card:nth-child(n) {
+    position: static;
+    width: 100%;
+    height: auto;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+  #merchant-story {
+    height: auto;
+    min-height: 0;
+  }
+  #merchant-story .merchant-story__stage {
+    container-type: normal;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  #merchant-story .merchant-story__column {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  #merchant-story .merchant-story__callout {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    text-align: left !important;
+    padding: 0;
+  }
+  #merchant-story .merchant-story__callout:after {
+    display: none;
+  }
+  #merchant-story .merchant-story__device-wrap {
+    grid-row: 1;
+    grid-column: 1/-1;
+    height: auto;
+    width: 100%;
+    order: 0;
+  }
+  #merchant-story .merchant-story__device {
+    width: 215px;
+  }
+  #merchant-story .merchant-story__real-card,
+  #merchant-story .merchant-story__screen-cardbox {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #merchant-story .merchant-story__stage {
+    container-type: normal;
+  }
+  #merchant-story .merchant-story__device {
+    width: min(100%, 340px);
+  }
+}
+#full-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #92aff6;
+  border-radius: 12px;
+  padding: 4px 14px;
+  min-height: 36px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+#full-toggle:hover,
+#full-toggle[aria-expanded="true"] {
+  background: #e6edff;
+}
+@media (max-width: 760px) and (min-height: 541px) and (prefers-reduced-motion: no-preference) {
+  #merchant-story .merchant-story__device-wrap {
+    height: calc(100% - 156px);
+  }
+  #merchant-story .merchant-story__device {
+    width: min(90%, 390px, calc(80cqh - 126px));
+  }
+  #merchant-story .merchant-story__callout {
+    top: calc(100% - 146px);
+  }
+}
+@media (max-width: 360px) {
+  .final-cta__box h2 {
+    font-size: 21px;
+  }
+  #merchant-story .merchant-story__callout {
+    padding: 0 4px;
+  }
+  #merchant-story .merchant-story__callout h3 {
+    font-size: 13px;
+  }
+  #merchant-story .merchant-story__callout p {
+    line-height: 1.28;
+  }
+}
