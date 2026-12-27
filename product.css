@@ -1,0 +1,312 @@
+.product {
+  padding-inline: 0;
+  overflow-x: clip;
+}
+.product * {
+  font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
+}
+.product .container {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: min(96%, 2120px);
+  margin: clamp(30px, 4vw, 70px) auto 0;
+  gap: clamp(12px, 1.2vw, 30px);
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 16px;
+  padding: clamp(14px, 1.18vw, 26px);
+  box-shadow: 0 5px 20px #17294306;
+}
+.product-image-box {
+  background: #eeeff0;
+  aspect-ratio: 387/324;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.product-image-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: darken;
+}
+.product-title {
+  font-size: clamp(17px, 1.21vw, 26px);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: #262626;
+  margin: 16px 0 10px;
+}
+.product-desc {
+  font-size: clamp(13px, 0.79vw, 17px);
+  font-weight: 500;
+  line-height: 1.7;
+  color: #191919;
+  margin-bottom: 18px;
+  text-transform: capitalize;
+}
+.shop-btn {
+  display: grid;
+  place-items: center;
+  margin-top: auto;
+  min-height: 48px;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 10px 4px;
+  text-align: center;
+  font-size: clamp(14px, 0.92vw, 18px);
+  font-weight: 600;
+  text-transform: none;
+  color: #1d1d1d;
+}
+.shop-btn:hover {
+  color: #fff;
+  background: #3069e7;
+  border-color: #3069e7;
+}
+@media (max-width: 1180px) {
+  .product .container {
+    width: 92%;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .product-card {
+    grid-column: span 2;
+    padding: 18px;
+  }
+  .product-card:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+  .product-title {
+    font-size: 21px;
+  }
+}
+@media (max-width: 830px) {
+  .product .container {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .product-card:nth-child(4) {
+    grid-column: span 2;
+  }
+  .product-card:last-child {
+    grid-column: 2 / span 2;
+  }
+}
+@media (max-width: 580px) {
+  .product .container {
+    display: flex;
+    flex-direction: column;
+    max-width: 405px;
+  }
+  .product .heading {
+    padding: 0 14px;
+  }
+  .product-desc {
+    font-size: 14px;
+  }
+}
+.product-steps {
+  display: none;
+}
+#product.sliding {
+  padding: 0;
+  scroll-margin-top: 0;
+  height: 500svh;
+}
+.sliding .product-stage {
+  height: 100svh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(12px, 2.5svh, 30px);
+  padding: 78px 0 12px;
+  overflow: clip;
+}
+.sliding .product-stage > * {
+  flex-shrink: 0;
+}
+.sliding .heading h1 {
+  font-size: clamp(22px, min(3.15vw, 5svh), 52px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+.sliding .container {
+  display: grid;
+  grid-template-columns: 100%;
+  width: min(82vw, clamp(330px, 46svh, 420px));
+  margin: 0;
+  gap: 0;
+  perspective: 1300px;
+}
+.sliding .container .product-card {
+  grid-area: 1/1;
+  padding: clamp(13px, 2.2svh, 23px);
+  will-change: transform, opacity;
+  transform-origin: 50% 50%;
+  border: 1px solid #e6e8ed;
+  box-shadow: 0 12px 28px #1128470b;
+  min-width: 0;
+}
+.sliding .product-image-box {
+  aspect-ratio: auto;
+  height: clamp(134px, 29svh, 315px);
+}
+.sliding .product-title {
+  font-size: clamp(19px, 2.75svh, 28px);
+  margin: clamp(8px, 1.6svh, 18px) 0 6px;
+}
+.sliding .product-desc {
+  font-size: clamp(13px, 1.65svh, 16px);
+  line-height: 1.46;
+  margin-bottom: 14px;
+}
+.sliding .shop-btn {
+  min-height: 42px;
+  font-size: 15px;
+}
+.sliding .product-steps {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.product-steps button {
+  border: none;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 34px;
+  cursor: pointer;
+}
+.product-steps button::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 10px;
+  background: #c1c9d8;
+  transition: width 0.2s;
+}
+.product-steps button[aria-current]::after {
+  background: #4077ff;
+  width: 28px;
+}
+@media (max-height: 735px) {
+  .sliding .product-stage {
+    gap: 10px;
+    padding: 68px 0 4px;
+  }
+  .sliding .product-image-box {
+    height: 23svh;
+  }
+  .sliding .product-title {
+    font-size: 18px;
+    margin-top: 9px;
+  }
+  .sliding .product-desc {
+    font-size: 13px;
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .sliding .product-card {
+    padding: 12px;
+  }
+  .sliding .shop-btn {
+    min-height: 36px;
+    padding: 7px;
+  }
+}
+@media (max-height: 620px) {
+  .sliding .product-image-box {
+    height: 18svh;
+  }
+  .sliding .heading h1 {
+    font-size: 19px;
+  }
+  .sliding .product-stage {
+    gap: 5px;
+  }
+  .sliding .container {
+    width: min(88vw, 370px);
+  }
+}
+@media (max-width: 520px) {
+  .sliding .heading h1 {
+    font-size: clamp(17px, 5.32vw, 24px);
+    letter-spacing: -0.04em;
+  }
+}
+/* Three desktop cards, two tablet cards and one phone card. */
+#product.sliding .container {
+  width: min(30vw, 46svh, 420px);
+}
+@media (max-width: 1024px) {
+  #product.sliding .container {
+    width: min(46vw, 45svh);
+  }
+  #product.sliding .container .product-card {
+    padding: clamp(9px, 2.6vw, 16px);
+  }
+  #product.sliding .product-image-box {
+    height: min(35vw, 24svh);
+  }
+  #product.sliding .product-title {
+    font-size: clamp(14px, 3.8vw, 20px);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+  #product.sliding .product-desc {
+    font-size: clamp(12px, 3.1vw, 15px);
+    line-height: 1.38;
+    text-transform: none;
+  }
+  #product.sliding .shop-btn {
+    font-size: clamp(12px, 3vw, 15px);
+    padding: 7px 3px;
+  }
+}
+@media (max-width: 1024px) and (max-height: 640px) {
+  #product.sliding .product-image-box {
+    height: 17svh;
+  }
+  #product.sliding .product-desc {
+    font-size: 11.5px;
+    line-height: 1.28;
+  }
+  #product.sliding .product-title {
+    font-size: 13px;
+  }
+}
+@media (max-width: 600px) {
+  #product.sliding .container {width:min(84vw, 380px)}
+  #product.sliding .container .product-card {padding:clamp(12px,2svh,20px)}
+  #product.sliding .product-image-box {height:min(56vw, 27svh)}
+  #product.sliding .product-title {font-size:clamp(18px,2.6svh,23px)}
+  #product.sliding .product-desc {font-size:clamp(13px,1.7svh,16px);line-height:1.45}
+  #product.sliding .shop-btn {font-size:15px}
+}
+@media (max-width:600px) and (max-height:680px){
+  #product.sliding .product-image-box {height:20svh}
+  #product.sliding .product-desc {font-size:13px;line-height:1.3}
+  #product.sliding .container {width:87vw}
+}
+/* Short screens and reduced motion use a native swipeable row. */
+#product:not(.sliding) .container {
+  display:grid;grid-auto-flow:column;grid-template-columns:none;
+  grid-auto-columns:calc((100% - 2 * 18px) / 3);gap:18px;
+  overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;
+}
+#product:not(.sliding) .product-card {grid-column:auto;scroll-snap-align:start;min-width:0}
+@media(max-width:1024px){#product:not(.sliding) .container{grid-auto-columns:calc((100% - 18px) / 2)}}
+@media(max-width:600px){#product:not(.sliding) .container{grid-auto-columns:100%}}
+/* Use the stage's existing top padding for the gap after the logo strip. */
+#product.sliding { margin-top: -48px; }
+@media (max-width: 1024px) and (min-height: 760px) {
+  #product.sliding { margin-top: -70px; }
+}

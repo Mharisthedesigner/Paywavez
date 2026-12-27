@@ -1,0 +1,446 @@
+/* Clip only the product entrance, without changing card dimensions. */
+#product {
+  overflow-x: clip;
+}
+.pw-extra,
+.pw-extra * {
+  font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
+  text-transform: none;
+}
+.pw-extra {
+  max-width: 1220px;
+  width: 86%;
+  margin: clamp(64px, 8vw, 124px) auto 0;
+  padding: 0;
+  color: #161616;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.pw-extra h2 {
+  font-size: clamp(30px, 3.15vw, 48px);
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+  text-wrap: balance;
+  margin-bottom: 18px;
+}
+.pw-extra p {
+  color: #414349;
+  text-wrap: pretty;
+}
+.pw-extra small,
+.pw-extra em {
+  color: #3069e7;
+  font-style: normal;
+  font-weight: 700;
+}
+.pw-extra small {
+  display: block;
+  margin-bottom: 12px;
+}
+.pw-extra :focus-visible {
+  outline: 3px solid #1d56c2;
+  outline-offset: 3px;
+}
+.pw-extra .btn,
+.pw-extra .outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  background: linear-gradient(110deg, #4077ff, #295fd7);
+  color: white;
+}
+.pw-extra .outline {
+  color: #191919;
+  background: transparent;
+  border: 1px solid;
+}
+.pw-extra .btn:hover,
+.pw-extra .outline:hover {
+  color: white;
+  background: #204db9;
+}
+#calculator,
+#capital {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 46% 40%;
+  justify-content: space-between;
+}
+#calculator form,
+#perks article {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px #17294306;
+}
+#calculator form {
+  padding: clamp(20px, 2.5vw, 40px);
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+#calculator label {
+  font-size: 15px;
+  font-weight: bold;
+  min-width: 0;
+}
+#calculator input {
+  display: block;
+  width: 100%;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  background: #f7f7f7;
+  padding: 13px;
+  margin-top: 8px;
+  font-weight: 400;
+  font-size: 16px;
+}
+#calculator output:empty {
+  display: none;
+}
+#calculator output {
+  font-size: 15px;
+  color: #15429e;
+}
+#perks {
+  text-align: center;
+}
+#perks .lede {
+  max-width: 580px;
+  margin: 16px auto 0;
+  font-size: 15px;
+}
+#perks .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 2.5vw, 40px);
+  margin: 44px 0;
+  text-align: left;
+}
+#perks article {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(290px, 28vw, 410px);
+}
+#perks b {
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: clamp(30px, 3vw, 46px);
+  width: 2em;
+  aspect-ratio: 1;
+  border-radius: 18%;
+  background: linear-gradient(130deg, #5088fb, #265ec9);
+  letter-spacing: -0.05em;
+  margin-bottom: 48px;
+}
+#perks h3 {
+  margin-top: auto;
+  font-size: clamp(21px, 1.8vw, 30px);
+  max-width: 18ch;
+  margin-bottom: 13px;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+}
+#perks article p {
+  font-size: 14px;
+}
+#capital {
+  position: relative;
+  grid-template-columns: 36% 23%;
+  min-height: min(50vw, 740px);
+  align-content: space-between;
+  padding: 36px 0;
+  isolation: isolate;
+}
+#capital img {
+  position: absolute;
+  bottom: 0;
+  left: 7%;
+  width: 66%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left bottom;
+  z-index: -1;
+  mask-image: linear-gradient(black 78%, transparent);
+}
+#capital h2,
+#capital small {
+  align-self: start;
+}
+#capital h2 {
+  font-size: min(3vw, 43px);
+}
+#capital small,
+#capital p:first-of-type {
+  text-align: right;
+}
+#capital p {
+  font-size: clamp(13px, 1vw, 16px);
+}
+#capital p:first-of-type {
+  grid-column: 2;
+}
+#capital p:last-of-type {
+  text-shadow: 0 0 6px white;
+  background: #f6f6f6de;
+  padding: 8px;
+  border-radius: 8px;
+}
+#capital a {
+  justify-self: end;
+}
+@media (max-width: 800px) {
+  .pw-extra {
+    width: 90%;
+  }
+  #calculator,
+  #capital,
+  #perks .grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  #perks article {
+    min-height: 240px;
+  }
+  #perks .grid {
+    margin: 28px auto;
+  }
+  #capital {
+    padding: 0;
+  }
+  #capital img {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-position: center;
+    order: 2;
+  }
+  #capital h2 {
+    font-size: 32px;
+    order: 1;
+  }
+  #capital small {
+    order: 0;
+    margin: 0;
+  }
+  #capital p,
+  #capital p:first-of-type,
+  #capital small {
+    text-align: left;
+    grid-column: 1;
+  }
+  #capital p,
+  #capital p:last-of-type {
+    font-size: 15px;
+    order: 3;
+    padding: 0;
+  }
+  #capital a {
+    order: 4;
+    justify-self: start;
+  }
+}
+#perks > h2 {
+  font-size: clamp(30px, 3.16vw, 50px);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  text-wrap: initial;
+}
+#perks h3 {
+  font-size: clamp(21px, 1.96vw, 30px);
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  max-width: none;
+}
+@media (min-width: 1300px) {
+  #perks .grid {
+    gap: 40px;
+  }
+  #perks article {
+    min-height: 410px;
+  }
+  #perks b {
+    font-size: 46px;
+  }
+}
+@media (max-width: 540px) {
+  #perks > h2 {
+    font-size: clamp(21px, 6.6vw, 32px);
+  }
+}
+#capital {
+  overflow: clip;
+  overflow-clip-margin: 12px;
+}
+#calculator {
+  grid-template-columns: 47% 44%;
+}
+#calculator h2 {
+  font-size: clamp(32px, 3.85vw, 50px);
+  text-wrap: initial;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+#calculator small {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+#calculator > div p {
+  margin: 12px 0;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.72;
+  color: #191919;
+}
+#full-toggle {
+  font-size: inherit;
+  background: none;
+  text-decoration: underline;
+  color: #2864da;
+  cursor: pointer;
+}
+#calculator form {
+  padding: clamp(20px, 2vw, 32px);
+  gap: 18px;
+}
+#calculator label {
+  display: block;
+  font-size: clamp(16px, 1.3vw, 20px);
+  letter-spacing: -0.025em;
+}
+#calculator form p {
+  font-size: 12px;
+  line-height: 1.55;
+  margin-top: 9px;
+  color: #303238;
+}
+#calculator :is(input, select) {
+  display: block;
+  border: none;
+  border-radius: 9px;
+  width: 100%;
+  padding: 15px 38px 15px 16px;
+  min-height: 50px;
+  appearance: none;
+  background: #f6f6f6
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='20' viewBox='0 0 14 20'%3E%3Cpath d='M7 1v17m-6-6 6 6 6-6' stroke='%23111' stroke-width='1.5' fill='none'/%3E%3C/svg%3E")
+    no-repeat right 15px center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+#calculator select {
+  cursor: pointer;
+}
+#calculator input::-webkit-inner-spin-button {
+  appearance: none;
+}
+#calculator .btn {
+  background: #4077ff;
+  font-size: 21px;
+  border-radius: 9px;
+}
+#calculator .btn:hover {
+  background: #2356c3;
+}
+#calculator output {
+  white-space: pre-line;
+  line-height: 1.6;
+}
+#full-fields label:not(:first-child) {
+  margin-top: 14px;
+}
+#capital h2 {
+  text-wrap: initial;
+  letter-spacing: -0.025em;
+}
+#capital strong {
+  color: #3269ed;
+}
+#capital small {
+  font-size: clamp(14px, 1.35vw, 19px);
+}
+#capital p:first-of-type {
+  color: #676767;
+  line-height: 1.6;
+}
+#capital .btn {
+  background: #4077ff;
+  padding: 16px 28px;
+}
+#capital .btn:hover {
+  background: #245adc;
+}
+@media (min-width: 801px) {
+  #capital {
+    grid-template-columns: 40% 24%;
+    padding-block: 22px;
+    min-height: min(51vw, 740px);
+  }
+  #capital img {
+    width: 73%;
+    left: 0;
+    object-position: center bottom;
+  }
+  #capital h2 {
+    font-size: min(3.25vw, 46px);
+  }
+  #capital p:last-of-type {
+    width: 81%;
+    padding: 0;
+    background: none;
+    text-shadow: 0 1px 4px white;
+    line-height: 1.7;
+  }
+  #capital a {
+    align-self: end;
+  }
+}
+@media (max-width: 800px) {
+  #calculator {
+    grid-template-columns: 1fr;
+  }
+  #calculator :is(input, select) {
+    font-size: 16px;
+  }
+  #capital p:last-of-type {
+    order: 3;
+  }
+  #capital p:first-of-type {
+    order: 4;
+  }
+  #capital .btn {
+    order: 5;
+  }
+}
+@media (min-width: 801px) {
+  #capital img {
+    left: 5%;
+    width: 71%;
+    mask-image: linear-gradient(black 74%, transparent 100%);
+  }
+  #capital p:last-of-type {
+    background: linear-gradient(90deg, #f6f6f6 20%, #f6f6f6cb);
+    border-radius: 5px;
+  }
+  #calculator {
+    grid-template-columns: 48% 44%;
+  }
+  #calculator h2 {
+    font-size: clamp(30px, 3.5vw, 47px);
+  }
+  #calculator form {
+    padding-block: clamp(30px, 3.4vw, 48px);
+    gap: 22px;
+  }
+  #calculator form p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+@media(max-width:800px){.calc-break{display:none}}
